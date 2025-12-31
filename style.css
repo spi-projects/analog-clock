@@ -1,0 +1,77 @@
+body{
+    height: 100vh;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+#clock-con{
+    height: 40vw;
+    width: 40vw;
+    border: 1px solid black;
+    margin: auto;
+    background: url(clock.png) no-repeat center;
+    background-size: cover;
+    padding: 0px;
+    display: grid ;
+    place-items: center center;
+}
+
+#hour, #minute, #second{
+    transform-origin: bottom;
+    background-color: #A88059;
+    border-radius: 10px;
+}
+
+#hour{
+    position: relative;
+    height: 25%;
+    width: 4%;
+    z-index: 3;
+    grid-area: 1/1;
+}
+#minute{
+    position: relative;
+    height: 35%;
+    width: 3%;
+    z-index: 2;
+    grid-area: 1/1;
+}
+#second{
+    position: relative;
+    height: 42%;
+    width: 2%;
+    background-color: rgb(0, 0, 0);
+    z-index: 4;
+    grid-area: 1/1;
+}
+
+@media (max-width: 650px){
+    #clock-con{
+        height: 80vw;
+        width: 80vw;
+    }   
+}
+
+@media (min-width : 650) and (max-width : 1000px){
+    #clock-con{
+        height: 70vw;
+        width: 70vw;
+    }   
+}
+@media (min-width : 1000px) and (max-width : 1400px){
+    #clock-con{
+        height: 50vw;
+        width: 50vw;
+    }   
+}
+@media (min-width : 1400px){
+    #clock-con{
+        height: 40vw;
+        width: 40vw;
+    }   
+}
